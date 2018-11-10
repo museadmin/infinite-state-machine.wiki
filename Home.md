@@ -20,22 +20,22 @@ In this manner, MUSE launches slave FSMs on remote servers, communicates with th
 
 ## Why an Infinite State Machine (ISM) rather than a Finite State Machine? 
 
-The ISM is designed to make the creation of state machines:
+The ISM uses [Convention over Configuration](https://en.wikipedia.org/wiki/Convention_over_configuration) to make the creation of state machines:
 
 * Modular
 * Faster
 * More flexible
 * More Accurate
 
-While FSMs like MUSE are powerful, concise, and efficient at implementing event driven code, they are very much the thing they are implementing. MUSE, for example, is very much a framework for running tasks with elevated permissions, on remote *NIX type servers.
+While FSMs like MUSE are powerful, concise, and efficient at implementing event driven code, they are very much the thing that they are implementing. MUSE, for example, is a framework for securely sequencing tasks with elevated permissions on remote *NIX type servers.
 
-If you want to write something else that is a State Machine, you pretty much have to start from scratch. You could lift and shit some of the DLLs in MUSE and reuse them, but the core state machine itself would need to be built from scratch.
+If you want to write something else that implements a State Machine, you have to start from scratch. You could lift and shift some of the DLLs in MUSE and reuse them, but the core state machine itself would need to be built from scratch.
 
-The raison d'etre for the ISM is to enable developers to plug-and-play "Action Packs" into a skeleton State Machine, that express different features that they need, without having to reinvent the wheel every time they do so.
+The raison d'etre for the ISM is to enable developers to plug-and-play "Action Packs" into a skeleton State Machine framework that express different features that they need, without having to reinvent the wheel every time they do so.
 
-To this end, the ISM has been designed with two development paths in mind:
+To this end, the ISM has been developed as a Java Object with two development paths in mind:
 
-1. Plug in an existing public action pack to add functionality to your ISM.
+1. Import an existing public action pack to add functionality to your ISM.
 2. Simplify the creation of new action packs to express unique functionality as required.
 
 So the developer has the best of two worlds:
@@ -44,4 +44,3 @@ So the developer has the best of two worlds:
 2. Speedy development of functionality unique to their own application.
 
 Leaving the developer to decide if the unique action packs that they develop should be publicly available or privately hosted...
-
