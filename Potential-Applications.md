@@ -58,6 +58,6 @@ While the IOT was the initial target for the ISM, it could in fact be applied in
 * Data center/s
 * Cloud instances
 * IOT
-* Small dedicated networks
+* Packet Radio Networks
 * Mobile Apps
 
