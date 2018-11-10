@@ -38,7 +38,7 @@ The developer is primarily interested in the execute() method when developing an
 The active() method queries the control database to see if the action is flagged to run in the current run phase and also to see if it's "Active" flag is set to true.
 
 ### Run Phase
-Note that there are a number of run phase states that the ISM can be in:
+Note that there are a number of run phase phases that the ISM can be in:
 
 * STARTING
 * RUNNING
