@@ -6,7 +6,7 @@
       </a>
     </p>
     
-    <p class="left">
+    <p class="right">
       © <span id="year">2018</span> Bradley Atkins. All rights reserved.
     </p>
 
