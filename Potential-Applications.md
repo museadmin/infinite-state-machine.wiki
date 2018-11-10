@@ -7,7 +7,7 @@ You can think of the Infinite State Machine (ISM) in the same way as a central n
 
 ![The Brain as an Action Hub](https://github.com/museadmin/infinite-state-machine/blob/master/src/main/resources/BrainAsActionHub.png)
 
-The brain knows that a given message is a sound if it comes from the ear, and a taste if it comes from the mouth and so on. So while the messages all have a common format – nerve impulses – they are interpreted correctly because they are from a known source.
+The brain knows that a given message is a sound if it comes from the ear, and a taste if it comes from a taste bud and so on. So while the messages all have a common format – nerve impulses – they are interpreted correctly because they are from a known source.
 
 Referring to the above analogy, the ISM is intended to not only be the brain, but also each transducer...
 
