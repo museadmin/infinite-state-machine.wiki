@@ -6,7 +6,5 @@
     <p class="left">
       © <span id="year">2018</span> Bradley Atkins. All rights reserved.
     </p>
-      <ul class="links right">
-        <li><a href="/terms-of-service">Terms of Service</a></li>
   </div>
 </div>
