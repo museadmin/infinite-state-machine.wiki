@@ -6,8 +6,8 @@ Each finite action that can be exercised by the Infinite State Machine (ISM) is 
 Here is an example of the action - ActionConfirmReadyToRun from the package com.github.museadmin.infinite_state_machine.core.action_pack
 
 `
-	package com.github.museadmin.infinite_state_machine.core.action_pack;
 
+	package com.github.museadmin.infinite_state_machine.core.action_pack;
 	import com.github.museadmin.infinite_state_machine.common.action.Action;
 
 	/**
