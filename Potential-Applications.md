@@ -29,11 +29,24 @@ But what if the supermarket wants to switch its freezers off at a _specific_ tim
 
 This could be implemented as an ISM running on an IOT device:
 
-
+![Typical Control Loop](https://github.com/museadmin/infinite-state-machine/blob/master/src/main/resources/ISM-Loop.png)
 
 In this scenario, the Supermarket's central ISM would need to send a message to each device at the correct time to switch off the equipment, and the energy supplier would also need to be able to verify that the equipment had indeed been switched off for the period in question.
 
 If each node were an IOT device, then it would be a simple matter for the supermarket central controller to switch the equipment on and off, while the energy supplier could have permission to call each node and send a message requesting a status update to confirm that the device was switched off.
 
-Because of the modular nature of the network, it would be possible to chain ISMs in any way desirable:
+Because of the modular nature of the network, it is possible to chain ISMs in any way desirable:
+
+![A typical ISM chain](https://github.com/museadmin/infinite-state-machine/blob/master/src/main/resources/ISM-Chain-1.png)
+
+In the above example, the supermarket routes the request to turn on and off the freezer node via the energy supplier. Thereby giving the supplier assurance that the node is being operated at the contracted times.
+
+Of course, within this scenario, individual nodes would be able to override the switch-off-action if the freezer was too warm for some reason. Potential actions within the node's action pack could include:
+
+* CONFIRM_OPERATING_TEMP
+* NOTIFY_FAULT
+* OVERRIDE_MASTER
+* SEND_EVENT_LOG
+
+In fact, any number of actions that operate the equipment or confirm compliance with the contractual agreement with the supplier.
 
