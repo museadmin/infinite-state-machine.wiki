@@ -27,6 +27,10 @@ All of them of course will have individual thermostats fitted that switch them o
 
 But what if the supermarket wants to switch its freezers off at a _specific_ time of day? Perhaps they have an arrangement with their energy supplier that gives them a significant discount if they switch off their equipment at peek demand times.
 
+This could be implemented as an ISM running on an IOT device:
+
+
+
 In this scenario, the Supermarket's central ISM would need to send a message to each device at the correct time to switch off the equipment, and the energy supplier would also need to be able to verify that the equipment had indeed been switched off for the period in question.
 
 If each node were an IOT device, then it would be a simple matter for the supermarket central controller to switch the equipment on and off, while the energy supplier could have permission to call each node and send a message requesting a status update to confirm that the device was switched off.
