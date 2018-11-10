@@ -46,5 +46,18 @@ Note that there are a number of run phase states that the ISM can be in:
 * EMERGENCY_SHUTDOWN
 * STOPPED
 
-An action is associated with a run phase from that list, or a phase of ALL, (Not recommended).
+An action is associated with a run phase from that list, or a phase of ALL, (Not recommended). Normally, the developer will be using RUNNING when developing a new action. This assures that the action will not fire until the ISM has fully booted up and has completed all actions that have the word **Before** in their name.
 
+The core action ActionConfirmReadyToRun is a system action that confirms this has happened before putting the ISM in a run state of RUNNING.
+
+The conditional line:
+
+    if (beforeActionsComplete())
+
+checks that all actions that have a name containing **Before** in their name are run and completed before returning true.
+
+Likewise, all actions with the word **After** in their name must complete before the ISM shuts down and exits.
+
+You can see that the execute method, when active and after all before actions have run, switches the run state to RUNNING, the ISM state to READY_TO_RUN and then it deactivates itself to prevent it executing multiple times.
+
+This is typical behaviour for an action. Some actions however, always run and never deactivate themselves, such as the action - ActionCheckForNewMessages – which checks the inbound directory for new message files and then copies them into the control database for processing. 
