@@ -50,3 +50,14 @@ Of course, within this scenario, individual nodes would be able to override the 
 
 In fact, any number of actions that operate the equipment or confirm compliance with the contractual agreement with the supplier.
 
+# Summary
+Hopefully this article has fired your imagination and your mind is now awash with potential applications for the Infinite State Machine. 
+
+While the IOT was the initial target for the ISM, it could in fact be applied in a number of areas such as:
+
+* Data center/s
+* Cloud instances
+* IOT
+* Small dedicated networks
+* Mobile Apps
+
