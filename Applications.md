@@ -15,4 +15,7 @@ Referring to the above analogy, the ISM is intended to not only be the brain, bu
 
 # The Internet of Things (IOT)
 
- 
+My first thought for a suitable application for the ISM would be in the IOT. If you have a distributed network of devices that you need to manage, then it would make sense to have a common application speaking in a common format at all nodes.
+
+If each device is running Java, then they can each have their own ISM running with the appropriate action packs to fulfil their functionality. 
+
