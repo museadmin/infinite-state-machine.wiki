@@ -3,7 +3,7 @@
 ***
 # The Brain as an Event Handler
 
-You can think of the Infinite State Machine (ISM) in the same way as a central nervous system. A brain is an event handler for multiple different transducers that send messages to it in a common format for handling. So, although they are sensing different things, such as touch, sound, taste and so on, they are communicating that information in a common format back to the brain for handling.
+You can think of the Infinite State Machine (ISM) in the same way as a central nervous system. A brain is an event handler for multiple transducers that each send messages to it in a common format. So, although they are sensing different things, such as touch, sound, taste and so on, they are communicating that information in a common format back to the brain for handling.
 
 ![The Brain as an Action Hub](https://github.com/museadmin/infinite-state-machine/blob/master/src/main/resources/BrainAsActionHub.png)
 
