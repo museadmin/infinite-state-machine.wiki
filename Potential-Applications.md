@@ -15,7 +15,21 @@ Referring to the above analogy, the ISM is intended to not only be the brain, bu
 
 # The Internet of Things (IOT)
 
-My first thought for a suitable application for the ISM would be in the IOT. If you have a distributed network of devices that you need to manage, then it would make sense to have a common application speaking in a common format at all nodes.
+My first thought for a suitable application for the ISM would be in the IOT. If you have a distributed network of devices that you need to manage, then it would make sense to have a common application speaking in a common format on all of the nodes and also the central 'Brain' or Event Handler.
 
-If each device is running Java, then they can each have their own ISM running with the appropriate action packs to fulfil their functionality. 
+If each device is running Java, then they can each have their own ISM running with the appropriate action packs to fulfil their functionality. While they are all communicating events back to the central brain in a common format.
+
+## An example Use Case
+
+A good example would be a supermarket that is trying to manage an estate of freezers / chillers etc. These will typically remain powered on 24/7 and over the course of a year will consume a considerable amount of power.
+
+All of them of course will have individual thermostats fitted that switch them off when the contents of the freezer or chiller are at the desired temperature. These thermostats will switch the power on and off at seemingly random times of day in direct response to rising and falling temperatures...
+
+But what if the supermarket wants to switch its freezers off at a _specific_ time of day? Perhaps they have an arrangement with their energy supplier that gives them a significant discount if they switch off their equipment at peek demand times.
+
+In this scenario, the Supermarket's central ISM would need to send a message to each device at the correct time to switch off the equipment, and the energy supplier would also need to be able to verify that the equipment had indeed been switched off for the period in question.
+
+If each node were an IOT device, then it would be a simple matter for the supermarket central controller to switch the equipment on and off, while the energy supplier could have permission to call each node and send a message requesting a status update to confirm that the device was switched off.
+
+Because of the modular nature of the network, it would be possible to chain ISMs in any way desirable:
 
