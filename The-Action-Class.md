@@ -30,21 +30,21 @@ Here is an example of the action - ActionConfirmReadyToRun from the package com.
 	  }
 	}
 
-As you can see, the class extends Action, which is defined in the interface IAction:
+As you can see, the class extends Action, which contains many helper methods and is defined in the interface IAction.
 
-	public interface IAction {
-	  void execute();
-	  void activate(String actionName);
-	  Boolean active();
-	  Boolean afterActionsComplete();
-	  Boolean beforeActionsComplete();
-	  void insertProperty(String property, String value);
-	  void setDataAccessLayer(DataAccessLayer dataAccessLayer);
-	  void setRunRoot(String runRoot);
-	  String queryProperty(String property);
-	  String queryRunPhase();
-	  void setState(String stateName);
-	  void updateProperty(String property, String value);
-	  void unsetState(String stateName);
-	}
+## The execute method
+The developer is primarily interested in the execute() method when developing an action. It is here that your action will execute its code if activated. Notice that the first line of code in the method is a conditional statement that checks of the Action has been activated.
+
+The active() method queries the control database to see if the action is flagged to run in the current run phase and also to see if it's "Active" flag is set to true.
+
+### Run Phase
+Note that there are a number of run phase states that the ISM can be in:
+
+* STARTING
+* RUNNING
+* NORMAL_SHUTDOWN
+* EMERGENCY_SHUTDOWN
+* STOPPED
+
+An action is associated with a run phase from that list, or a phase of ALL, (Not recommended).
 
