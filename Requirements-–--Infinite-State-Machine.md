@@ -14,3 +14,4 @@ The core of the ISM requires the following characteristics:
 |ISMC-3|Must be implemented as a Java object that can be easily imported into a user's project from the centralised Apache Maven repository.|
 |ISMC-4|Support for a JSON definition of tables required by an action pack. Conventional libraries for creating tables using convention over configuration by definition require a *conventional* table, such as a *users* or *customers* etc. While developers of action packs will want to define their own tables, that can be transparently rendered by the DAL in the underlying RDBMS in use, regardless of its schema syntax.|
 |ISMC-5|In addition to being able to create tables, developers will then want to load standing data into them in order to express the state of their own actions.|
+
